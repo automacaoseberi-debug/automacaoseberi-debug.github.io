@@ -1,7 +1,7 @@
 {
-  "versao": "1.2.2",
-  "build": 5,
+  "versao": "1.2.3",
+  "build": 6,
   "build_minimo": 0,
   "apk": "https://github.com/automacaoseberi-debug/automacaoseberi-debug.github.io/releases/latest/download/app-release.apk",
-  "notas": "- Novos níveis: Programador de manutenção e Gerente\n- Programador cria serviços, manutenções e projetos para outras pessoas\n- Cadastro de computadores, servidores, VPNs, sites e outros, com senhas\n- Senhas: só quem cadastrou ou a Automação alteram; o Gerente vê todas\n- Relatório de senhas separado, com filtros\n- Cartões (módulos) nos CLPs, com entradas e saídas DI, DO, AI, AO...\n- Fotos na ordem em que foram adicionadas\n- Manutenções que se repetem (semana, 15 dias, meses)"
+  "notas": "- Caminho completo: Setor > Equipamento > Painel > CLP / inversor / IHM\n- Em Setores, toque para abrir e fechar o que está dentro; adicione equipamento, painel e CLP direto no setor\n- CLP que atende vários setores (ex.: área suja e área limpa)\n- Serviços, manutenções, projetos e relatórios começam com os seus; escolha Todos ou uma pessoa\n- Painel elétrico com componentes e links do Google Drive\n- Corrigido erro ao gerar PDF com 3, 5... fotos e textos longos\n- Novos níveis: Programador de manutenção e Gerente\n- Cadastro de computadores, servidores, VPNs, sites e outros, com senhas\n- Relatório de senhas separado"
 }
